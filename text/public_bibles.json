@@ -922,5 +922,16 @@
     "code": "DRA",
     "version": "Douay-Rheims 1899 American Edition",
     "row_number": 85
+  },
+  {
+    "unique_id": "c4fe6411-8dc1-495f-ac2c-509629b59db8",
+    "title": "CBMR, Cebuano Bible Minor Revision",
+    "file_size": 1.83,
+    "link": "https://github.com/shepherdbible/host/raw/refs/heads/main/bible/public/CBMR%2C%20Cebuano%20Bible%20Minor%20Revision.zip",
+    "site": "https://github.com/shepherdbible/host",
+    "language": "Cebuano",
+    "code": "CBMR",
+    "version": "Cebuano Bible Minor Revision",
+    "row_number": 86
   }
 ]
