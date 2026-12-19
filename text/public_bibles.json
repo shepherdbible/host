@@ -933,5 +933,16 @@
     "code": "CBMR",
     "version": "Cebuano Bible Minor Revision",
     "row_number": 86
+  },
+  {
+    "unique_id": "349be0a6-4796-4659-818f-1c94d703cdfb",
+    "title": "AB1905RL, Ang Biblia 1905 (Tagalog, Red Letters)",
+    "file_size": 2.57,
+    "link": "https://github.com/shepherdbible/host/raw/refs/heads/main/bible/public/AB1905RL%2C%20Ang%20Biblia%201905%20%28Tagalog%2C%20Red%20Letters%29.zip",
+    "site": "https://bible.org.ph/",
+    "language": "Tagalog",
+    "code": "AB1905RL",
+    "version": "Ang Biblia 1905 (Tagalog, Red Letters)",
+    "row_number": 87
   }
 ]
